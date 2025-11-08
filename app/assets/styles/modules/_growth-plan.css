@@ -1,0 +1,100 @@
+.growth-plan {
+    background-color: $black;
+    color: $white;
+    padding-block: 5rem;
+    /* Skew */
+    /*clip-path: polygon(0 0, 100% 5%, 100% 100%, 0% 100%);*/
+    clip-path: polygon(0 2%, 100% 0, 100% 98%, 0% 100%);
+    @mixin atMedium {
+      padding-block: 7rem;
+      clip-path: polygon(0 5%, 100% 0, 100% 95%, 0% 100%);
+    }
+    
+    
+    /*position: relative;
+    overflow: hidden;
+
+    &::before,
+    &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: inherit;
+    z-index: -1;
+    }
+
+    &::before {
+    top: 0px;
+    transform: skewY(-5deg);
+    transform-origin: top left;
+    }
+
+    &::after {
+    bottom: 10px;
+    transform: skewY(5deg);
+    transform-origin: bottom left;
+    }*/
+
+    &__sec {
+        margin: 0 auto;
+        padding: 2rem 0;
+
+        h2 {
+            padding-bottom: 1.5rem;
+            text-align: center;
+            @mixin textGradient;
+        }
+
+        table {
+            border-radius: 2px;
+            border-collapse: collapse;
+            text-align: center;
+            border-radius: 5px;
+            margin: auto;
+        }
+
+        .table-responsive {
+            @mixin forSmall {
+                width: 100%;
+                overflow-y: auto;
+            }
+        }
+        
+        th, td {
+            padding: 1.2rem;
+            border: 1.5px solid gold;
+        }
+
+        @mixin forSmall {
+            @media (max-width: 768px) {
+  table, thead, tbody, th, td, tr {
+    display: block;
+    width: 100%;
+  }
+
+  thead {
+    display: none;
+  }
+
+  td {
+    position: relative;
+    padding-left: 50%;
+    text-align: right;
+    border: 1px solid #af9e03;
+  }
+
+  td::before {
+    position: absolute;
+    left: 10px;
+    width: 45%;
+    white-space: nowrap;
+    font-weight: bold;
+    text-align: left;
+    content: attr(data-label); /* label added in HTML */
+  }
+}
+        }
+    }
+}

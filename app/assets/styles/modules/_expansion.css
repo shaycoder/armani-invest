@@ -1,0 +1,43 @@
+.expansion {
+    background-color: $black;
+    color: $white;
+    padding-block: 5rem;
+    clip-path: polygon(0 2%, 100% 0, 100% 98%, 0% 100%);
+    
+    @mixin atMedium {
+        padding-block: 7rem;
+        clip-path: polygon(0 5%, 100% 0, 100% 95%, 0% 100%);
+    }
+
+    h2 {
+      @mixin textGradient;
+    }
+
+    &__sec {
+        display: grid;
+        @mixin atMedium {
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin: 0 auto;
+            padding: 2rem 0;
+        }
+
+        img {
+            padding-block: 2rem;
+            @mixin atMedium {
+                padding: 1.2rem;
+            }
+        }
+
+        h2 {
+            padding-bottom: 1.5rem;
+            text-align: center;
+            @mixin textGradient;
+        }
+
+        p {
+            line-height: 1.8;
+            font-size: 1.025rem;
+        }
+    }
+}

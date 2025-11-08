@@ -1,0 +1,36 @@
+.bottom-sec {
+    h2 {
+        font-size: 2.2rem;
+        text-align: center;
+        @mixin atMedium {
+            text-align: left;
+            font-size: 2.7rem;
+        }
+    }
+
+    &__image {
+        margin: 2rem auto;
+        max-width: 400px;
+        
+        img {
+            border-radius: 10px;
+            box-shadow: 6px 6px 12px rgba(0, 0, 0, 0.7);
+            transition: transform 0.3s ease-out;
+            &:hover {
+                transform: scale(1.02) translateY(-5px);
+                cursor: pointer;
+            }
+        }
+    }
+
+    p {
+        text-align: center;
+        font-size: 1.5rem;
+        max-width: 900px;
+        margin: 0 auto;
+        font-style: italic;
+        @mixin forSmall {
+            font-size: 1.2rem;
+        }
+    }
+}
